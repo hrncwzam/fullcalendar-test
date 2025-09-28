@@ -1,0 +1,39 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 40px;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+#calendar {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+td.fc-day-sat {
+  background-color: #e5ffff;/
+
+}
+
+.fc-daygrid-event-harness{
+  color: #fff;
+  background-color: #3788d8;
+  border: solid;
+  border-width: 1px;
+}
+
+
+td.fc-day-holiday {
+  background-color: #fff2e5;/
+}
+td.fc-day-sun {
+  background-color: #f2e5ff;/
+}
+
+.fc-list-event-time {
+  display: none;
+} 
